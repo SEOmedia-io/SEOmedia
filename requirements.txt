@@ -1,0 +1,22 @@
+# =============================================================================
+# SEOMedia.io — Python Dependencies
+# Optimized for Streamlit Cloud and Hugging Face Spaces deployment
+# =============================================================================
+
+# ── Core Web Framework ──────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Image Processing ────────────────────────────────────────────────────────
+# Pillow: Core image open/save/convert/compress — WebP, JPEG, PNG support
+Pillow>=10.3.0
+
+# piexif: Read and write EXIF metadata fields in JPEG files
+# Used in Tab 3 (Local SEO Geo-Tagger) for GPS and meta field injection
+piexif>=1.1.3
+
+# ── Standard Library Modules (no install needed — listed for documentation) ──
+# io        — in-memory BytesIO streams (no temp file I/O)
+# re        — regex for slug/sanitization helpers
+# json      — JSON-LD schema serialization
+# zipfile   — in-memory ZIP bundle generation
+# struct    — (used internally by piexif)
